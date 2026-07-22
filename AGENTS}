@@ -1,0 +1,27 @@
+# Sistema Multiagente de Inteligencia Artificial
+**Proyecto Integrador:** Análisis Económico y Financiero de Holcim Ecuador S.A.
+
+---
+
+## 1. Objetivo General del Sistema
+Coordinar un flujo de trabajo especializado con múltiples agentes de IA para evaluar la viabilidad de la inversión de CapEx ($12.5M USD) de Holcim Ecuador S.A. en cemento ecológico (EcoPact), integrando finanzas corporativas e ingeniería económica.
+
+---
+
+## 2. Definición de Agentes y Responsabilidades
+
+| Agente | Función y Responsabilidad |
+| :--- | :--- |
+| **Agente Coordinador** | Divide el problema, asigna tareas al resto de agentes e integra los resultados. |
+| **Agente Investigador Económico** | Analiza el contexto macroeconómico de Ecuador y la posición de Holcim en el sector construcción. |
+| **Agente de Datos** | Recolecta, limpia y estructura datos de estados financieros e indicadores macroeconómicos. |
+| **Agente Financiero** | Calcula razones financieras (Liquidez, ROA, ROE, DuPont), estructura de deuda y WACC. |
+| **Agente de Ingeniería Económica** | Proyecta el flujo de caja libre, calcula VAN, TIR, B/C y Payback Descontado. |
+| **Agente de Riesgo y Auditoría** | Revisa críticamente las alucinaciones/errores de la IA, ejecuta análisis de sensibilidad y escenarios. |
+| **Agente de Visualización** | Diseña el dashboard interactivo en React/Next.js listo para despliegue en Vercel. |
+
+---
+
+## 3. Secuencia y Reglas de Validación
+1. **Validación Humana (Estudiante):** Ningún cálculo de VAN o TIR generado por la IA es aceptado sin recálculo o comprobación.
+2. **Criterios de Contradicción:** Si el Agente Financiero arroja un WACC incoherente, el Agente Auditor fuerza el ajuste según la fórmula $WACC = K_e(E/V) + K_d(1-t)(D/V)$.
